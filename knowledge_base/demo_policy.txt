@@ -1,0 +1,19 @@
+Fictional Demo Health Cover Policy
+
+This fictional sample policy is provided only to test ClaimAssist AI. It is
+not an actual insurance contract and does not guarantee that any claim will
+be approved.
+
+Waiting period for specified procedures
+
+Knee replacement and other specified procedures are subject to a waiting
+period of 24 months from the policy start date. Coverage remains subject to
+medical necessity, policy eligibility, and the other terms and exclusions
+in the policy.
+
+Reimbursement documents
+
+For a reimbursement claim, submit the completed claim form, hospital
+discharge summary, itemized hospital invoice, and proof of payment. For a
+knee replacement claim, also submit the implant sticker and implant invoice
+when applicable.

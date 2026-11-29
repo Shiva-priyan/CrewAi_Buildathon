@@ -1,0 +1,8 @@
+.env
+service-account.json
+gen-lang-client-*.json
+answers.txt
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

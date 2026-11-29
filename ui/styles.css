@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.stApp {
+    font-family: Inter, Arial, sans-serif;
+    color: #10243E;
+    background: linear-gradient(
+        135deg,
+        #EAF3FF 0%,
+        #F4F8FF 50%,
+        #FFFFFF 100%
+    ) !important;
+}
+
+.stApp :is(h1, h2, h3, h4, p, label, input, textarea, button) {
+    font-family: Inter, Arial, sans-serif !important;
+}
+
+.stApp h1 {
+    color: #10243E;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.stApp h2 {
+    color: #10243E;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.stApp h3 {
+    color: #10243E;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.stApp :is(p, label) {
+    color: #334155;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+[data-testid="stWidgetLabel"] p {
+    color: #10243E;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+[data-testid="stHeader"] {
+    background-color: #F4F8FF;
+    color: #10243E;
+}
+
+.stTextArea textarea,
+.stTextInput input {
+    background-color: #FFFFFF;
+    color: #10243E;
+    font-size: 16px;
+    line-height: 1.65;
+    border-radius: 12px;
+    caret-color: #175BF4;
+}
+
+.stTextArea textarea::placeholder,
+.stTextInput input::placeholder {
+    color: #64748B;
+}
+
+.stTextArea [data-baseweb="textarea"],
+.stTextInput [data-baseweb="input"] {
+    background-color: #FFFFFF;
+    border: 1px solid #C7D8EE;
+    border-radius: 12px;
+}
+
+.stTextArea [data-baseweb="textarea"]:focus-within,
+.stTextInput [data-baseweb="input"]:focus-within {
+    border-color: #175BF4;
+    box-shadow: 0 0 0 3px #175BF415;
+}
+
+.stButton button:is([kind="primary"], [data-testid="stBaseButton-primary"]) {
+    background: linear-gradient(100deg, #175BF4, #007FE8, #00B8A9);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    min-height: 48px;
+    padding: 10px 28px;
+    box-shadow: 0 4px 14px #175BF430;
+}
+
+.stButton button:is([kind="primary"], [data-testid="stBaseButton-primary"]) p {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.stButton button:is([kind="primary"], [data-testid="stBaseButton-primary"]):hover:not(:disabled) {
+    box-shadow: 0 6px 20px #175BF450;
+    transform: translateY(-1px);
+}
+
+.stButton button:is([kind="primary"], [data-testid="stBaseButton-primary"]):disabled {
+    opacity: 0.55;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #FFFFFF;
+    border: 1px dashed #9CB9E5;
+    border-radius: 12px;
+}
+
+[data-testid="stFileUploaderDropzone"] small {
+    color: #64748B;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background: #EDF4FF;
+    color: #175BF4;
+    border: 1px solid #B7CCF2;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+[data-testid="stFileUploaderDropzone"] button p {
+    color: #175BF4;
+}
+
+.agents {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.agent {
+    background: white;
+    color: #10243E;
+    border: 2px solid #DCE7F5;
+    border-radius: 18px;
+    padding: 16px;
+    transition: background-color 0.3s, border-color 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.agent .avatar {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-bottom: 0.65rem;
+    border-radius: 12px;
+    background: #F2F7FF;
+    font-size: 1.4rem;
+    object-fit: cover;
+}
+
+.stApp .agent h3 {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.stApp .agent p {
+    margin: 0.25rem 0 0;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.agent .astatus {
+    display: block;
+    margin-top: 0.25rem;
+    color: #64748B;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 14px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    padding: 12px 18px;
+}
+
+.stTabs [data-baseweb="tab"] p {
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] p {
+    color: #175BF4;
+    font-weight: 700;
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background-color: #175BF4;
+}
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] p {
+    color: #10243E;
+}
+
+.stProgress [role="progressbar"],
+.stProgress [data-testid="stProgressBarTrack"] {
+    background-color: #DCE7F5;
+    border-radius: 10px;
+}
+
+.stProgress [data-testid="stProgressBarTrack"] > div,
+.stProgress [role="progressbar"] > div:not([data-testid="stProgressBarTrack"]) {
+    background: linear-gradient(90deg, #175BF4, #00B8A9);
+}
+
+.agent.active {
+    border-color: #175BF4;
+    background: #EDF7FF;
+    animation: glow 2s infinite;
+}
+
+.agent.active .astatus {
+    color: #175BF4;
+}
+
+.agent.waiting .avatar {
+    opacity: 0.6;
+    filter: grayscale(0.5);
+}
+
+.agent.completed .astatus {
+    color: #15803D;
+}
+
+.agent.warning .astatus {
+    color: #B45309;
+}
+
+.agent.failed .astatus {
+    color: #B91C1C;
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 8px #175BF425;
+    }
+
+    50% {
+        box-shadow: 0 0 23px #175BF445;
+    }
+}
+
+@media (max-width: 700px) {
+    .agents {
+        grid-template-columns: 1fr;
+    }
+
+    .stApp h1 {
+        font-size: 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .agent {
+        transition: none;
+    }
+
+    .agent.active {
+        animation: none;
+    }
+}
